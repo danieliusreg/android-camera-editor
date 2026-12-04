@@ -10,6 +10,16 @@ An Android camera and photo editing application developed as university coursewo
 - Save edited images to the device using MediaStore and share images through Android intents.
 - Photo history with a favorites filter and locally persisted favorite selections.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="170" alt="Home screen" />
+  <img src="screenshots/photo-preview.png" width="170" alt="Photo preview" />
+  <img src="screenshots/editor.png" width="170" alt="Photo editor" />
+  <img src="screenshots/editor-features.png" width="170" alt="Editing tools in use" />
+  <img src="screenshots/history.png" width="170" alt="Photo history" />
+</p>
+
 ## Running
 1. Extract the archive or clone the repository.
 2. Open the root project directory in Android Studio.
@@ -24,4 +34,6 @@ An Android camera and photo editing application developed as university coursewo
 - `HistoryScreen.kt`: saved images and favorites.
 
 ## Review status and attribution
-Original source and build configuration retained. This review archive has not been built or run by the reviewer. The decorative glasses and bunny ears PNG assets are retained for private testing; their provenance and redistribution permissions must be confirmed before public release. The Android Gradle wrapper and AndroidX dependencies are third-party tools and libraries under their respective terms. No project-wide open-source license is asserted.
+The application was developed as university coursework with AI-assisted coding and debugging. The author manually ran the application and supplied screenshots demonstrating photo preview, editing and photo history. The replacement glasses and bunny ears PNG stickers were generated with AI. This is a manual demonstration, not exhaustive testing. The Android Gradle wrapper and AndroidX dependencies are third-party tools and libraries under their respective terms. No project-wide open-source license is asserted.
+
+This repository contains the clean-history version of the project, with replacement AI-generated stickers and refreshed screenshots. The earlier review repository remains separate and private.
